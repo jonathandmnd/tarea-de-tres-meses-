@@ -152,3 +152,38 @@ const urlWhatsapp = dominioWa + rutaWa + encodeURIComponent(mensajeWhatsapp);
 }
 
 document.addEventListener("DOMContentLoaded", actualizarBarraPedido);
+// =========================================
+// FORMULARIO DE CONTÁCTENOS -> WHATSAPP
+// =========================================
+document.addEventListener("DOMContentLoaded", () => {
+  const formContacto = document.getElementById("contactForm");
+
+  if (formContacto) {
+    formContacto.addEventListener("submit", function (e) {
+      e.preventDefault(); // Evita que la página se recargue sola
+
+      const nombre = document.getElementById("nombre").value.trim();
+      const telefono = document.getElementById("telefono").value.trim();
+      const correo = document.getElementById("correo").value.trim();
+      const selectAsunto = document.getElementById("asunto");
+      const asuntoTexto = selectAsunto.options[selectAsunto.selectedIndex].text;
+      const mensaje = document.getElementById("mensaje").value.trim();
+
+      let textoWhatsapp = `Hola Pintunal, les escribo desde el formulario web:\n\n`;
+      textoWhatsapp += `*Nombre:* ${nombre}\n`;
+      textoWhatsapp += `*Teléfono:* ${telefono}\n`;
+      if (correo) {
+        textoWhatsapp += `*Correo:* ${correo}\n`;
+      }
+      textoWhatsapp += `*Motivo:* ${asuntoTexto}\n`;
+      textoWhatsapp += `*Mensaje:* ${mensaje}`;
+
+      const dominioWa = "https://api." + "whatsapp.com";
+      const rutaWa = "/send?phone=593994952187&text=";
+      const urlFinal = dominioWa + rutaWa + encodeURIComponent(textoWhatsapp);
+
+      window.open(urlFinal, "_blank", "noopener,noreferrer");
+      formContacto.reset();
+    });
+  }
+});

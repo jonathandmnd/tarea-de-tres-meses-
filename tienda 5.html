@@ -12,7 +12,10 @@
   <link rel="stylesheet" href="https://cloudflare.com">
   <!-- Archivo CSS compartido -->
   <link rel="stylesheet" href="Untitled-1.css">
+    <!-- Conexión al archivo JavaScript externo -->
+  <script src="java.js"></script>
 </head>
+
 <body>
 
   <!-- Barra de Navegación Superior -->
@@ -50,12 +53,7 @@
         <div>
           <h2>Línea de Pinturas y Recubrimientos</h2>
           <p class="subtitle">Precios referenciales por presentación. Haz clic en el ícono de WhatsApp para pedir.</p>
-        </div>
-        <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-primary">
-          <i class="fa-brands fa-whatsapp"></i>
-          <span>Pedir lista completa</span>
-        </a>
-      </div>
+        
 
       <!-- Cuadrícula de Productos -->
       <div class="catalog-grid">
@@ -70,9 +68,9 @@
             <h3>Pintura Látex</h3>
             <div class="item-footer">
               <span class="item-price">$18.50</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <button type="button" class="btn-order" onclick="abrirSelectorColor('Pintura Látex',18.50)">
+                <i class="fa-solid fa-palette"></i> Elegir color
+              </button>
             </div>
           </div>
         </article>
@@ -87,9 +85,11 @@
             <h3>Esmalte Sintético</h3>
             <div class="item-footer">
               <span class="item-price">$22.00</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="abrirSelectorColor('Esmalte Sintético',22.00)">
+  <i class="fa-solid fa-palette"></i> Elegir color
+</button>
+
             </div>
           </div>
         </article>
@@ -104,9 +104,11 @@
             <h3>Pintura Acrílica</h3>
             <div class="item-footer">
               <span class="item-price">$65.00</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="abrirSelectorColor('Pintura Acrílica',65.00)">
+  <i class="fa-solid fa-palette"></i> Elegir color
+</button>
+
             </div>
           </div>
         </article>
@@ -121,9 +123,11 @@
             <h3>Anticorrosivo</h3>
             <div class="item-footer">
               <span class="item-price">$20.00</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="abrirSelectorColor('Anticorrosivo',20.00)">
+  <i class="fa-solid fa-palette"></i> Elegir color
+</button>
+
             </div>
           </div>
         </article>
@@ -138,9 +142,11 @@
             <h3>Impermeabilizante</h3>
             <div class="item-footer">
               <span class="item-price">$72.00</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+             <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="abrirSelectorColor('Impermeabilizante',72.00)">
+  <i class="fa-solid fa-palette"></i> Elegir color
+</button>
+
             </div>
           </div>
         </article>
@@ -155,9 +161,11 @@
             <h3>Sellador Acrílico</h3>
             <div class="item-footer">
               <span class="item-price">$15.00</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="abrirSelectorColor('Sellador Acrílico',15.00)">
+  <i class="fa-solid fa-palette"></i> Elegir color
+</button>
+
             </div>
           </div>
         </article>
@@ -172,9 +180,11 @@
             <h3>Barniz Marino</h3>
             <div class="item-footer">
               <span class="item-price">$24.50</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="abrirSelectorColor('Barniz Marino',24.50)">
+  <i class="fa-solid fa-palette"></i> Elegir color
+</button>
+
             </div>
           </div>
         </article>
@@ -189,9 +199,11 @@
             <h3>Pintura en Aerosol</h3>
             <div class="item-footer">
               <span class="item-price">$4.50</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order" title="Pedir por WhatsApp">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+             <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="abrirSelectorColor('Pintura en Aerosol',4.50)">
+  <i class="fa-solid fa-palette"></i> Elegir color
+</button>
+
             </div>
           </div>
         </article>
@@ -206,9 +218,11 @@
             <h3>Empaste Interior</h3>
             <div class="item-footer">
               <span class="item-price">$11.00</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+            <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="agregarProductoDirecto('Empaste Interior',11.00)">
+  <i class="fa-solid fa-plus"></i> Agregar
+</button>
+
             </div>
           </div>
         </article>
@@ -223,9 +237,10 @@
             <h3>Thinner Acrílico</h3>
             <div class="item-footer">
               <span class="item-price">$9.50</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="agregarProductoDirecto('Thinner Acrílico',9.50)">
+  <i class="fa-solid fa-plus"></i> Agregar
+</button>
             </div>
           </div>
         </article>
@@ -240,9 +255,10 @@
             <h3>Rodillo Antigota</h3>
             <div class="item-footer">
               <span class="item-price">$5.25</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+              <!-- Ejemplo en Pintura Látex -->
+<button type="button" class="btn-order" onclick="agregarProductoDirecto('Rodillo Antigota',5.25)">
+  <i class="fa-solid fa-plus"></i> Agregar
+</button>
             </div>
           </div>
         </article>
@@ -257,9 +273,9 @@
             <h3>Brocha Profesional</h3>
             <div class="item-footer">
               <span class="item-price">$3.80</span>
-              <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">
-                <i class="fa-brands fa-whatsapp"></i> Pedir
-              </a>
+             <button type="button" class="btn-order" onclick="agregarProductoDirecto('Brocha Profesional',3.80)">
+  <i class="fa-solid fa-plus"></i> Agregar
+</button>
             </div>
           </div>
         </article>
@@ -273,7 +289,7 @@
   <footer class="site-footer">
     <div class="footer-container">
       <div class="footer-brand">
-        <strong>PINTUNAL</strong>
+        <strong>PINTURAL</strong>
         <p>Calidad y color para tus espacios en Guayaquil.</p>
       </div>
       <ul class="footer-nav">
@@ -284,10 +300,9 @@
         <li><a href="tienda 5.html">tienda</a></li>
       </ul>
       <div class="footer-copy">
-        &copy; 2026 Pintunal. Todos los derechos reservados.
+        &copy; 2026 Pintural. Todos los derechos reservados.
       </div>
     </div>
   </footer>
-
 </body>
 </html>

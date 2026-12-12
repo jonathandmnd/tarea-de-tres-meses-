@@ -1032,3 +1032,38 @@ grid-template-columns: 1fr;
   display: block;
   border-bottom: 1px solid var(--border);
 }
+/* Estilos para videos en la galería */
+.gallery-video {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  background-color: #0f172a;
+  border-bottom: 1px solid var(--border);
+}
+
+.video-embed-wrapper {
+  width: 100%;
+  height: 220px;
+  border-bottom: 1px solid var(--border);
+  background-color: #0f172a;
+}
+
+.video-embed-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+/* Centrar la tarjeta del video en la galería */
+.video-card-centered {
+  grid-column: 1 / -1;   /* Ocupa todo el ancho de la fila para poder centrarse */
+  max-width: 560px;      /* Ancho ideal para ver bien el video */
+  width: 100%;
+  margin: 12px auto 0;   /* "auto" la centra horizontalmente */
+}
+
+.video-card-centered .gallery-video,
+.video-card-centered .video-embed-wrapper {
+  height: 315px;         /* Altura proporcional 16:9 para que no se vea cortado */
+}
